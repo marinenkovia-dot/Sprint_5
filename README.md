@@ -1,9 +1,9 @@
 # Sprint_5 — автотесты для Stellar Burgers (Selenium)
 ## Выбор браузера (Chrome, Firefox)
-- Отредактировань переменную browser в файле conftest.py
+- Отредактировань переменную browser в файле cfg.py
 ## Изменить базовый URL или данные для входа
-- Отредактировать переменную base_url в файле conftest.py
-- Отредактировать переменные email, password в файле conftest.py
+- Отредактировать переменную base_url в файле cfg.py
+- Отредактировать переменные email, password в файле cfg.py
 
 ## Тесты
 - Регистрация (test_registration.py)
