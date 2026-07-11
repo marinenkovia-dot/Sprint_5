@@ -21,11 +21,12 @@ class PersonalCabinetLocators:
     BTN_LOGOUT = "//button[text()='Выход']"                                         # Кнопка «Выйти»
 
 class ConstructorLocators:
-    CURRENT_TABS = "//div[contains(@class, 'tab_tab_type_current__2BEPc')]/span"    # Текущая вкладка
-    BTN_SAUCES = "//span[text()= 'Соусы']"                                          # Вкладка соусы 
-    BTN_FILLINGS =  "//span[text()= 'Начинки']"                                     # Вкладка Начинки
-    BTN_BUNS = "//span[text()= 'Булки']"                                            # Вкладка Булки
-    BTN_CONSTRUCTOR = "//p[text()='Конструктор']"                                   # Кнопка Конструктор из ЛК
-    CONTAINER_CONSTRUCTOR = "[class*='ingredients__menuContainer']"                 # Контейнер конструктора
-    LOGO = "div.AppHeader_header__logo__2D0X2 > a"                                  # Логотип
+    CURRENT_TABS = "//div[contains(@class, 'tab_tab_type_current__2BEPc')]/span"                        # Текущая вкладка
+    CURRENT_TABS_BUNS = "//div[contains(@class, 'tab_tab_type_current__2BEPc')]/span[text()='Булки']"   # Текущая вкладка Булки
+    BTN_SAUCES = "//span[text()= 'Соусы']"                                                              # Вкладка соусы 
+    BTN_FILLINGS =  "//span[text()= 'Начинки']"                                                         # Вкладка Начинки
+    BTN_BUNS = "//span[text()= 'Булки']"                                                                # Вкладка Булки
+    BTN_CONSTRUCTOR = "//p[text()='Конструктор']"                                                       # Кнопка Конструктор из ЛК
+    CONTAINER_CONSTRUCTOR = "[class*='ingredients__menuContainer']"                                     # Контейнер конструктора
+    LOGO = "div.AppHeader_header__logo__2D0X2 > a"                                                      # Логотип
     

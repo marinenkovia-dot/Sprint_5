@@ -65,7 +65,7 @@ class TestConstructor:
         driver.find_element(By.XPATH, ConstructorLocators.BTN_BUNS).click()
 
         WebDriverWait(driver, 5).until(EC.visibility_of_element_located(
-            (By.XPATH, "//div[contains(@class, 'tab_tab_type_current__2BEPc')]/span[text()='Булки']")))
+            (By.XPATH, ConstructorLocators.CURRENT_TABS_BUNS)))
         
         assert 'Булки' in driver.find_element(By.XPATH, 
             ConstructorLocators.CURRENT_TABS).text
